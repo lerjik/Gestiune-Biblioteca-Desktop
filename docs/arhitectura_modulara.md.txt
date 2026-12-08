@@ -1,0 +1,13 @@
+# Arhitectura Modulară a Aplicației „Gestiune Biblioteca Desktop”
+
+Aplicația este structurată pe straturi independente pentru a asigura separarea responsabilităților:
+
+1. **Stratul de Prezentare (Presentation / UI):**
+   - Interfața grafică în Figma (Catalog cărți, Modal adăugare, Împrumut și Retur).
+   - Preia acțiunile bibliotecarului și afișează datele.
+
+2. **Stratul de Logică de Business (Business Logic Layer / BLL):**
+   - Procesează regulile: verifică dacă o carte e disponibilă, validează datele noi, calculează termenul de returnare.
+
+3. **Stratul de Acces la Date (Data Access Layer / DAL):**
+   - Stochează și preia datele din baza de date (cărți, cititori, împrumuturi active).
